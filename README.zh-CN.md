@@ -41,6 +41,7 @@ npx skills add lucasliu8224-create/ERP-Consultant-
 - [`docs/side-chat-division.md`](docs/side-chat-division.md)——长活进旁聊、主聊只做调度与拍板；同一件事只在一个聊天推进。
 - [`docs/failure-modes.md`](docs/failure-modes.md)——这套工作法要防的失败模式，以及每件东西对应修哪一个。
 - [`docs/sap-solution-rules.md`](docs/sap-solution-rules.md)——SAP 方案规则精选（脱敏）：架构图先行、每步点名 SAP 机制、证据纪律。
+- [`docs/erp-presales/`](docs/erp-presales/README.md)——如何做 ERP 售前项目全流程：调研、方案架构、汇报、报价/标书、交接交付。
 - [`scripts/redline-scan.py`](scripts/redline-scan.py)——发布前扫描：令牌/密钥模式、邮箱、自备 denylist。仅用标准库。
 
 ## 维护方式

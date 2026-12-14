@@ -41,6 +41,7 @@ The full narrative is in [docs/failure-modes.md](docs/failure-modes.md).
 - [`docs/side-chat-division.md`](docs/side-chat-division.md) — splitting long-running work into side chats while the main chat keeps dispatch and decisions; one thread, one chat.
 - [`docs/failure-modes.md`](docs/failure-modes.md) — the failure modes this playbook is built against, and which piece fixes each.
 - [`docs/sap-solution-rules.md`](docs/sap-solution-rules.md) — selected, anonymised rules for SAP solution proposals (in Chinese): architecture-first expression, naming the specific SAP mechanism per process step, evidence discipline.
+- [`docs/erp-presales/`](docs/erp-presales/README.md) — how to run an ERP pre-sales engagement end to end (in Chinese): discovery, solution architecture, presenting, quotation/bid, handover to delivery.
 - [`scripts/redline-scan.py`](scripts/redline-scan.py) — pre-publish scan for token/secret patterns, email addresses, and your own denylist terms. Standard library only.
 
 ## How this is maintained

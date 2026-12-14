@@ -3,7 +3,13 @@
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - Unreleased
+## [Unreleased]
+
+### Added
+
+- Docs: ERP pre-sales end to end (`docs/erp-presales/`, Chinese with English introductions) — overview of the five stages plus discovery, solution architecture, and presenting.
+
+## [0.1.0] - 2026-12-14
 
 First public release, assembled from methods in daily use.
 
